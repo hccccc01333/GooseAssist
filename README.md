@@ -1,19 +1,16 @@
-<div align="center">
+<p align="center"><img src=".github/readme/hero.svg" alt="GooseAssist: Remember the round" width="100%"></p>
 
-# GooseAssist
+# GooseAssist · 鹅鸭杀手游对局记录
 
-**鹅鸭杀手游的对局搭档 · 行动时自动记，开会时按轮看**
+**有时你只想知道：刚才在走廊遇到的是几号？** 会上打开这一轮的路线回放，找到经过走廊的时间，再对照当时的画面和相遇记录。
 
-![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-30583B?style=flat-square)
-![ARM64](https://img.shields.io/badge/CPU-arm64--v8a-466E49?style=flat-square)
-![测试版](https://img.shields.io/badge/2.0.69-内测中-C18B29?style=flat-square)
+**内测中，暂无公开下载。** 需要 Android 8.0+ 和 ARM64，暂不支持 iOS。
 
-[能帮我记什么](#能帮我记什么) · [第一次使用](#第一次使用) · [参与内测](#参与内测) · [隐私与权限](#隐私与权限)
+[看能记录什么](#能帮我记什么) · [第一次使用](#第一次使用) · [内测与反馈](#参与内测) · [隐私与权限](#隐私与权限)
 
-</div>
+![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-30583B?style=flat-square) ![ARM64](https://img.shields.io/badge/CPU-arm64--v8a-466E49?style=flat-square)
 
-> **“刚才在走廊遇到的，到底是几号？”**<br>
-> 打开这一轮的路线，拖到经过走廊的那一秒，看看当时的画面。游戏里来不及记下来的细节，开会时再慢慢核对。
+---
 
 <p align="center">
   <a href="images/overview.png"><img src="images/overview.png" width="48%" alt="GooseAssist 概念海报，按轮复盘路线与关键事件"></a>
@@ -68,3 +65,5 @@
 - **AI 问答默认关闭。** 本地记录无需模型密钥。启用外部模型、转写或视觉服务后，相关请求会发送到你配置的服务。请勿公开密钥或他人的语音。
 
 GooseAssist 是个人开发的非官方项目，与游戏官方无隶属关系。请遵守游戏规则，并尊重其他玩家的隐私。
+
+<sub>[Project icon · SVG](.github/readme/icon.svg)</sub>
